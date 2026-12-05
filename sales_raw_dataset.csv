@@ -1,0 +1,241 @@
+Order_ID,Order_Date,Customer_ID,City,Region,Product,Category,Quantity,Unit_Price,Discount,Sales,Payment_Mode
+ORD-1001,2025-02-02,CUST-007,Hyderabad,South,Laptop,Computers,5.0,57472.47,0.15,244258.0,Net Banking
+ORD-1002,2025-10-10,CUST-053,Mumbai,East,Laptop,Computers,2.0,52192.71,0.1,93946.88,UPI
+ORD-1003,2025-08-27,CUST-075,Jaipur,East,Smartphone,Mobiles,5.0,19825.91,0.05,94173.07,Card
+ORD-1004,2025-06-10,CUST-013,Jaipur,South,Headphones,Accessories,5.0,1542.31,0.1,6940.39,Card
+ORD-1005,2025-06-08,CUST-039,Patna,South,Headphones,Accessories,6.0,1574.67,0.05,8975.62,Card
+ORD-1006,2025-11-10,CUST-065,,West,Mouse,Accessories,2.0,496.02,0.1,892.84,Card
+ORD-1007,2025-02-01,CUST-002,Kolkata,West,Monitor,Computers,4.0,11780.08,0.05,44764.3,UPI
+ORD-1008,2025-09-12,CUST-026,Delhi,East,Mouse,Accessories,4.0,508.11,0.0,2032.44,Cash
+ORD-1009,2025-03-15,CUST-059,Jaipur,West,Laptop,Computers,2.0,57630.47,0.15,97971.8,Card
+ORD-1010,2025-02-04,CUST-019,Delhi,North,Laptop,Computers,5.0,50548.53,0.2,202194.12,Cash
+ORD-1011,2025-07-12,CUST-065,Jaipur,South,Monitor,Computers,3.0,13187.24,0.1,35605.55,UPI
+ORD-1012,2025-12-23,CUST-073,Kolkata,West,Mouse,Accessories,5.0,502.26,0.05,2385.74,Net Banking
+ORD-1013,2025-09-26,CUST-035,Jaipur,West,Smartphone,Mobiles,2.0,18996.41,0.05,36093.18,UPI
+ORD-1014,2025-10-05,CUST-018,Jaipur,North,Mouse,Accessories,1.0,558.62,0.15,474.83,Cash
+ORD-1015,2025-09-19,CUST-053,Bengaluru,South,Headphones,Accessories,3.0,1946.89,0.05,5548.64,Net Banking
+ORD-1016,2025-10-14,CUST-001,Jaipur,West,Laptop,Computers,6.0,51080.6,0.15,260511.06,UPI
+ORD-1017,2025-07-07,CUST-013,Patna,North,Laptop,Computers,1.0,60463.36,0.2,48370.69,Card
+ORD-1018,2025-02-16,CUST-023,Kolkata, north ,Monitor,Computers,6.0,10907.16,0.2,52354.37,Net Banking
+ORD-1019,2025-11-03,CUST-012,Jaipur,North,Smartphone,Mobiles,7.0,22004.89,0.1,138630.81,UPI
+ORD-1020,2025-06-14,CUST-078,Delhi,South,Smartphone,Mobiles,2.0,23172.55,0.0,46345.1,Cash
+ORD-1021,2025-07-02,CUST-016,Hyderabad,West,Mouse,Accessories,5.0,512.17,0.1,2304.76,UPI
+ORD-1022,2025-05-16,CUST-035,Delhi,East,Keyboard,Accessories,1.0,800.39,0.15,680.33,Net Banking
+ORD-1023,2025-03-08,CUST-040,Pune,East,Laptop,Computers,3.0,51715.65,0.0,155146.95,Card
+ORD-1024,2025-12-05,CUST-040,Delhi,East,Mouse,Accessories,4.0,563.72,0.05,2142.14,Cash
+ORD-1025,2025-10-13,CUST-012,Patna,South,Laptop,Computers,5.0,48497.31,0.15,206113.57,UPI
+ORD-1026,2025-08-24,CUST-060,Hyderabad,South,Mouse,Accessories,2.0,564.95,0.1,1016.91,Card
+ORD-1027,2025-05-27,CUST-009,Kolkata,West,Monitor,Computers,6.0,10264.21,0.15,52347.47,Card
+ORD-1028,2025-10-28,CUST-062,Pune,West,Keyboard,Accessories,4.0,908.31,0.05,3451.58,Net Banking
+ORD-1029,2025-07-19,CUST-030,Jaipur,South,Laptop ,Accessories,5.0,876.39,0.0,4381.95,UPI
+ORD-1030,2025-06-11,CUST-043,Mumbai,South,Monitor,Computers,7.0,11834.03,0.2,66270.57,UPI
+ORD-1031,2025-06-14,CUST-009,Jaipur,North,Mouse,Accessories,6.0,547.49,0.2,2627.95,Card
+ORD-1032,2025-03-24,CUST-026,Kolkata,West,Monitor,Computers,3.0,13168.79,0.0,39506.37,UPI
+ORD-1033,2025-02-03,CUST-023,Pune,North,Mouse,Accessories,7.0,449.83,0.0,3148.81,Card
+ORD-1034,2025-07-22,CUST-016,Mumbai,West,Laptop,Computers,4.0,47664.02,0.0,190656.08,UPI
+ORD-1035,2025-11-21,CUST-032,Hyderabad,South,Headphones,Accessories,5.0,1897.59,0.2,7590.36,Net Banking
+ORD-1036,2025-01-24,CUST-043,Delhi,South,Monitor,Computers,6.0,13264.07,0.2,63667.54,UPI
+ORD-1037,2025-11-10,CUST-046,Jaipur,South,Mouse,Accessories,2.0,462.41,0.15,786.1,Card
+ORD-1038,2025-10-30,CUST-072,Delhi,North,Laptop,Computers,1.0,55391.92,0.05,52622.32,Net Banking
+ORD-1039,2025-04-12,CUST-008,Hyderabad,West,Laptop,Computers,1.0,62009.89,0.15,52708.41,Net Banking
+ORD-1040,2025-08-19,CUST-047,Hyderabad,East,Mouse,Accessories,2.0,545.3,0.2,872.48,Cash
+ORD-1041,2025-03-02,CUST-043,Kolkata,East,Monitor,Computers,6.0,10684.39,0.2,51285.07,Net Banking
+ORD-1042,2025-10-04,CUST-055,Patna,North,Mouse,Accessories,6.0,482.76,0.1,2606.9,Card
+ORD-1043,2025-09-13,CUST-034,Pune,North,Laptop,Computers,1.0,54634.98,0.0,54634.98,Card
+ORD-1044,2025-05-10,CUST-035,Bengaluru,North,Headphones,Accessories,4.0,1706.85,0.05,6486.03,Cash
+ORD-1045,2025-01-25,CUST-074,Hyderabad,South,Smartphone,Mobiles,,24962.46,0.15,63654.27,Net Banking
+ORD-1046,2025-12-21,CUST-040,Patna,North,Smartphone,Mobiles,4.0,24300.5,0.1,87481.8,Net Banking
+ORD-1047,2025-06-12,CUST-024,Mumbai,East,Monitor,Computers,4.0,12478.5,0.0,49914.0,UPI
+ORD-1048,2025-11-22,CUST-074,Mumbai,West,Smartphone,Mobiles,5.0,24380.75,0.15,103618.19,Cash
+ORD-1049,2025-09-05,CUST-007,Pune,West,Monitor,Computers,1.0,12812.58,0.1,11531.32,Cash
+ORD-1050,2025-10-12,CUST-033,Pune,South,Laptop,Computers,7.0,59964.59,0.2,335801.7,Net Banking
+ORD-1051,2025-10-05,CUST-021,Patna,East,Mouse,Accessories,6.0,566.9,0.0,3401.4,UPI
+ORD-1052,2025-03-13,CUST-011,Pune,North,Laptop,Computers,4.0,49576.31,0.15,168559.45,Cash
+ORD-1053,2025-05-13,CUST-062,Jaipur,West,Headphones,Accessories,4.0,1812.22,0.15,6161.55,Cash
+ORD-1054,2025-06-20,CUST-068,Delhi,West,Headphones,Accessories,2.0,2032.87,0.1,3659.17,UPI
+ORD-1055,2025-07-01,CUST-034,Jaipur,West,Keyboard,Accessories,1.0,942.62,0.15,801.23,UPI
+ORD-1056,2025-01-16,CUST-066,Hyderabad,East,Keyboard,Accessories,6.0,1007.56,0.05,5743.09,Card
+ORD-1057,2025-07-19,CUST-013,Jaipur,North,Keyboard,Accessories,3.0,849.9,0.05,2422.21,UPI
+ORD-1058,2025-02-26,CUST-011,Patna,North,Mouse,Accessories,4.0,482.5,0.1,1737.0,Cash
+ORD-1059,2025-09-29,CUST-039,Mumbai,South,Mouse,Accessories,7.0,542.05,0.15,3225.2,Cash
+ORD-1060,2025-09-07,CUST-034,Delhi,South,Mouse,Accessories,1.0,567.68,0.15,482.53,Net Banking
+ORD-1061,2025-12-03,CUST-048,Delhi,East,Mouse,Accessories,5.0,443.29,,1994.81,Cash
+ORD-1062,2025-09-29,CUST-035,Kolkata,West,Laptop,Computers,1.0,60369.09,0.1,54332.18,Card
+ORD-1063,2025-05-14,CUST-074,Patna,West,Smartphone,Mobiles,4.0,20692.72,0.1,74493.79,Cash
+ORD-1064,2025-12-20,CUST-055,Kolkata,West,Laptop,Computers,3.0,61256.8,0.2,147016.32,Net Banking
+ORD-1065,2025-05-30,CUST-054,Mumbai,East,Laptop,Computers,1.0,63235.23,0.0,63235.23,Cash
+ORD-1066,2025-04-29,CUST-020,Mumbai,South,Laptop,Computers,5.0,47228.49,0.2,188913.96,UPI
+ORD-1067,2025-11-27,CUST-073,Kolkata,East,Mouse,Accessories,6.0,454.73,0.0,2728.38,Net Banking
+ORD-1068,2025-05-16,CUST-066,Pune,West,Laptop,Computers,1.0,47602.36,0.0,47602.36,Net Banking
+ORD-1069,2025-01-28,CUST-005,Patna,West,Mouse,Accessories,2.0,552.41,0.05,1049.58,Net Banking
+ORD-1070,2025-06-21,CUST-066,Hyderabad,South,Mouse,Accessories,1.0,529.72,0.15,450.26,UPI
+ORD-1071,2025-10-18,CUST-041,Pune,East,Headphones,Accessories,2.0,1597.46,0.15,2715.68,Cash
+ORD-1072,2025-03-11,CUST-066,Patna,North,Monitor,Computers,1.0,10758.77,0.2,8607.02,UPI
+ORD-1073,2025-06-18,CUST-079,Patna,East,Laptop,Computers,2.0,58463.43,0.1,105234.17,Cash
+ORD-1074,2025-02-17,CUST-018,Jaipur,South,Laptop,Computers,1.0,47448.78,0.15,40331.46,Cash
+ORD-1075,2025-09-08,CUST-015,Bengaluru,West,Headphones,Accessories,2.0,1579.53,0.15,2685.2,Cash
+ORD-1076,2025-06-23,CUST-070,Pune,South,Headphones,Accessories,4.0,1873.66,0.15,6370.44,UPI
+ORD-1077,2025-05-01,CUST-047,Pune,East,Smartphone,Mobiles,7.0,20688.86,0.1,130339.82,Card
+ORD-1078,2025-03-24,CUST-037,Pune,East,Monitor,Computers,4.0,10734.38,0.2,34350.02,Card
+ORD-1079,2025-07-26,CUST-011,Jaipur,South,Mouse,Accessories,4.0,442.88,0.2,1417.22,UPI
+ORD-1080,2025-09-02,CUST-033,Patna,West,Smartphone,Mobiles,5.0,22732.52,0.1,102296.34,Card
+ORD-1081,2025-12-10,CUST-048,Pune,South,Laptop,Computers,3.0,50340.87,0.2,120818.09,Net Banking
+ORD-1082,2025-06-09,CUST-012,Mumbai,North,Laptop,Computers,3.0,54573.19,0.1,147347.61,Cash
+ORD-1083,2025-02-28,CUST-052,Pune,East,Headphones,Accessories,4.0,1909.08,0.1,6872.69,Cash
+ORD-1084,2025-10-31,CUST-016,Bengaluru,East,Smartphone,Mobiles,2.0,22324.35,0.15,37951.39,Cash
+ORD-1085,2025-08-18,CUST-059,Pune,West,Monitor,Computers,3.0,12045.86,0.2,28910.06,UPI
+ORD-1086,2025-09-13,CUST-022,Hyderabad,North,Mouse,Accessories,6.0,503.04,0.1,2716.42,Card
+ORD-1087,2025-02-05,CUST-010,Delhi,North,Monitor,Computers,6.0,11978.91,0.0,71873.46,Net Banking
+ORD-1088,2025-04-25,CUST-046,Kolkata,South,Mouse,Accessories,6.0,467.09,0.0,2802.54,UPI
+ORD-1089,2025-10-08,CUST-002,Bengaluru,West,Keyboard,Accessories,3.0,965.53,0.2,2317.27,Cash
+ORD-1090,2025-10-31,CUST-020,Pune,East,Mouse,Accessories,3.0,448.04,0.05,1276.91,UPI
+ORD-1090,2025-06-08,CUST-080,Bengaluru,West,Monitor,Computers,3.0,13650.35,0.0,40951.05,Card
+ORD-1092,2025-10-21,CUST-061,Bengaluru,West,Smartphone,Mobiles,6.0,23355.68,0.15,119113.97,Cash
+ORD-1093,2025-11-04,CUST-043,Bengaluru,North,Headphones,Accessories,1.0,1642.89,0.15,1396.46,Cash
+ORD-1094,2025-05-22,CUST-077,Pune,North,Laptop,Computers,3.0,63070.69,0.2,151369.66,Net Banking
+ORD-1095,2025-11-24,CUST-036,Hyderabad,South,Keyboard,Accessories,7.0,803.23,0.1,5060.35,Card
+ORD-1096,2025-04-16,CUST-039,Bengaluru,West,Laptop,Computers,6.0,53907.35,0.15,274927.48,UPI
+ORD-1097,2025-03-29,CUST-004,Patna,North,Smartphone,Mobiles,2.0,24686.88,0.2,39499.01,UPI
+ORD-1098,2025-09-07,CUST-058,Bengaluru,North,Smartphone,Mobiles,2.0,22570.54,0.1,40626.97,UPI
+ORD-1099,2025-08-21,CUST-052,Pune,East,Smartphone,Mobiles,2.0,24267.68,0.2,38828.29,Card
+ORD-1100,2025-02-21,CUST-058,Kolkata,East,Keyboard,Accessories,6.0,780.69,0.15,3981.52,Cash
+ORD-1101,2025-10-31,CUST-039,Pune,West,Mouse,Accessories,3.0,551.67,0.05,1572.26,Cash
+ORD-1102,2025-03-14,CUST-025,Pune,North,Mouse,Accessories,3.0,561.43,0.1,1515.86,Net Banking
+ORD-1103,2025-10-21,CUST-043,Pune,North,Headphones,Accessories,3.0,1799.36,0.2,4318.46,UPI
+ORD-1104,2025-01-03,CUST-032,Mumbai,North,Headphones,Accessories,7.0,1870.65,0.2,10475.64,Card
+ORD-1105,2025-10-18,CUST-075,Patna,South,Smartphone,Mobiles,2.0,18863.83,0.15,32068.51,Card
+ORD-1106,2025-10-15,CUST-034,Kolkata,North,Smartphone,Mobiles,1.0,18748.28,0.1,16873.45,Cash
+ORD-1107,2025-10-12,CUST-050,Jaipur,South,Monitor,Computers,5.0,13734.5,0.2,54938.0,Net Banking
+ORD-1108,2025-08-31,CUST-023,Jaipur,East,Keyboard,Accessories,5.0,959.59,0.2,3838.36,Net Banking
+ORD-1109,2025-06-22,CUST-059,Hyderabad,South,Headphones,Accessories,7.0,1591.62,0.1,10027.21,Cash
+ORD-1110,2025-09-15,CUST-009,Jaipur,North,Monitor,Computers,7.0,13691.33,0.15,81463.41,Card
+ORD-1111,2025-04-12,CUST-028,Delhi,North,Keyboard,Accessories,6.0,967.5,0.15,4934.25,Card
+ORD-1112,2025-10-12,CUST-071,Jaipur,West,Laptop,Computers,4.0,54830.05,0.15,186422.17,Card
+ORD-1113,2025-07-22,CUST-064,Patna,North,Smartphone,Mobiles,7.0,21416.4,0.0,149914.8,UPI
+ORD-1114,2025-06-17,CUST-036,Hyderabad,North,Monitor,Computers,4.0,13528.93,0.2,43292.58,UPI
+ORD-1115,2025-07-04,CUST-009,Jaipur,East,Laptop,Computers,3.0,47553.52,0.05,135527.53,Net Banking
+ORD-1116,2025-07-27,CUST-060,Patna,South,Keyboard,Accessories,5.0,998.67,0.15,4244.35,Net Banking
+ORD-1117,2025-01-14,CUST-050,Mumbai,West,Headphones,Accessories,1.0,1656.65,0.0,1656.65,Card
+ORD-1118,2025-02-21,CUST-043,Delhi,West,Laptop,Computers,7.0,57925.24,0.1,364929.01,Card
+ORD-1119,2025-03-31,CUST-020,Bengaluru,West,Keyboard,Accessories,7.0,946.34,0.05,6293.16,Cash
+ORD-1120,2025-02-11,CUST-057,Pune,South,Headphones,Accessories,6.0,1691.43,0.2,8118.86,Card
+ORD-1121,2025-06-10,CUST-016,Patna,North,Laptop,Computers,2.0,61378.2,0.2,98205.12,Cash
+ORD-1122,2025-09-01,CUST-043,Jaipur,East,Headphones,Accessories,4.0,1966.01,0.15,6684.43,Card
+ORD-1123,2025-08-27,CUST-046,Mumbai,West,Keyboard,Accessories,3.0,801.94,0.0,2405.82,Net Banking
+ORD-1124,2025-06-21,CUST-040,Jaipur,North,Keyboard,Accessories,6.0,870.94,0.1,4703.08,Card
+ORD-1125,2025-11-09,CUST-006,Kolkata,North,Headphones,Accessories,1.0,1727.3,0.0,1727.3,Cash
+ORD-1126,2025-07-26,CUST-071,Kolkata,South,Laptop,Computers,3.0,57219.91,0.1,154493.76,Card
+ORD-1127,2025-01-29,CUST-044,Jaipur,South,Mouse,Accessories,7.0,537.79,0.1,3388.08,Card
+ORD-1128,2025-10-07,CUST-072,Jaipur,South,Mouse,Accessories,3.0,473.8,0.05,1350.33,Cash
+ORD-1129,2025-07-29,CUST-053,Delhi,South,Mouse,Accessories,6.0,513.61,0.15,2619.41,Net Banking
+ORD-1130,2025-08-20,CUST-028,Hyderabad,North,Smartphone,Mobiles,3.0,19725.91,0.05,56218.84,Card
+ORD-1131,2025-07-26,CUST-063,Patna,South,Laptop,Computers,4.0,59817.58,0.1,215343.29,Net Banking
+ORD-1132,2025-07-22,CUST-021,Hyderabad,East,Headphones,Accessories,7.0,1894.28,0.2,10607.97,Net Banking
+ORD-1133,2025-02-03,CUST-045,Kolkata,North,Smartphone,Mobiles,6.0,19922.18,0.0,119533.08,Card
+ORD-1134,2025-07-24,CUST-075,Bengaluru,North,Monitor,Computers,3.0,12045.84,0.2,28910.02,UPI
+ORD-1135,2025-10-18,CUST-004,Delhi,North,Mouse,Accessories,7.0,440.45,0.05,2928.99,Cash
+ORD-1136,2025-04-21,CUST-064,Kolkata,North,Laptop,Computers,7.0,55265.45,0.1,348172.33,UPI
+ORD-1137,2025-08-09,CUST-005,Jaipur,East,Mouse,Accessories,1.0,482.68,0.15,410.28,Card
+ORD-1138,2025-01-12,CUST-019,Bengaluru,North,Smartphone,Mobiles,7.0,21301.23,0.05,141653.18,UPI
+ORD-1139,2025-05-07,CUST-001,Delhi,East,Smartphone,Mobiles,1.0,24394.25,0.0,24394.25,Card
+ORD-1140,2025-06-09,CUST-045,Hyderabad,South,Headphones,Accessories,1.0,1762.92,0.05,1674.77,Net Banking
+ORD-1141,2025-12-25,CUST-020,Jaipur,South,Monitor,Computers,2.0,11360.97,0.1,20449.75,Net Banking
+ORD-1142,2025-03-20,CUST-020,Jaipur,South,Keyboard,Accessories,3.0,854.3,0.05,2434.75,UPI
+ORD-1143,2025-04-11,CUST-013,Pune,North,Headphones,Accessories,4.0,1914.24,0.0,7656.96,Card
+ORD-1144,2025-05-30,CUST-075,Mumbai,West,Laptop,Computers,1.0,46902.79,0.2,37522.23,UPI
+ORD-1145,2025-12-29,CUST-020,Delhi,East,Laptop,Computers,1.0,56982.46,0.1,51284.21,UPI
+ORD-1146,2025-11-08,CUST-023,Hyderabad,East,Monitor,Computers,5.0,10217.07,0.2,40868.28,Cash
+ORD-1147,2025-01-13,CUST-069,Kolkata,South,Headphones,Accessories,2.0,1947.39,0.2,3115.82,UPI
+ORD-1148,2025-03-27,CUST-073,Jaipur,North,Mouse,Accessories,4.0,515.51,0.1,1855.84,Card
+ORD-1149,2025-10-27,CUST-064,Delhi,East,Keyboard,Accessories,6.0,850.97,0.1,4595.24,Card
+ORD-1150,2025-01-22,CUST-066,Delhi,West,Smartphone,Mobiles,4.0,20796.4,0.1,74867.04,UPI
+ORD-1151,2025-11-09,CUST-014,Patna,East,Keyboard,Accessories,3.0,770.14,0.15,1963.86,Net Banking
+ORD-1152,2025-04-13,CUST-010,Jaipur,North,Keyboard,Accessories,3.0,850.63,0.15,2169.11,Cash
+ORD-1153,2025-12-01,CUST-056,Delhi,North,Smartphone,Mobiles,1.0,19648.54,0.15,16701.26,Net Banking
+ORD-1154,2025-04-18,CUST-074,Delhi,East,Monitor,Computers,1.0,10214.43,0.2,8171.54,Net Banking
+ORD-1155,2025-06-08,CUST-072,Delhi,West,Monitor,Computers,5.0,10656.88,0.1,47955.96,Card
+ORD-1156,2025-08-30,CUST-058,Delhi,South,Monitor,Computers,2.0,11183.47,0.15,19011.9,Cash
+ORD-1157,2025-02-16,CUST-067,Mumbai,North,Laptop,Computers,3.0,57699.75,0.2,138479.4,UPI
+ORD-1158,2025-07-23,CUST-068,Kolkata,East,Monitor,Computers,2.0,13346.0,0.05,25357.4,Cash
+ORD-1159,2025-07-04,CUST-055,Pune,East,Smartphone,Mobiles,4.0,21314.7,0.15,72469.98,Net Banking
+ORD-1160,2025-10-14,CUST-012,Bengaluru,West,Monitor,Computers,2.0,13740.3,0.15,23358.51,Cash
+ORD-1161,2025-12-30,CUST-042,Bengaluru,South,Mouse,Accessories,1.0,544.4,0.05,517.18,Net Banking
+ORD-1162,2025-08-31,CUST-013,Patna,South,Laptop,Computers,6.0,53267.62,0.2,255684.58,UPI
+ORD-1163,2025-05-30,CUST-016,Jaipur,West,Headphones,Accessories,7.0,1626.36,0.15,9676.84,Net Banking
+ORD-1164,2025-05-29,CUST-071,Patna,East,Mouse,Accessories,2.0,495.47,0.05,941.39,Net Banking
+ORD-1165,2025-06-02,CUST-060,Patna,East,Monitor,Computers,3.0,12061.27,0.0,36183.81,Cash
+ORD-1166,2025-10-25,CUST-063,Jaipur,East,Keyboard,Accessories,7.0,793.25,0.1,4997.48,Net Banking
+ORD-1167,2025-04-28,CUST-017,Bengaluru,East,Mouse,Accessories,6.0,439.98,0.0,2639.88,Card
+ORD-1168,2025-03-02,CUST-065,Patna,West,Laptop,Computers,2.0,52972.89,0.2,84756.62,Net Banking
+ORD-1169,2025-05-03,CUST-049,Pune,East,Monitor,Computers,3.0,11348.88,0.05,32344.31,Card
+ORD-1170,2025-01-09,CUST-041,Bengaluru,North,Headphones,Accessories,1.0,2035.11,0.15,1729.84,UPI
+ORD-1171,2025-02-08,CUST-011,Kolkata,North,Headphones,Accessories,3.0,1742.82,0.15,4444.19,Card
+ORD-1172,2025-02-02,CUST-059,Mumbai,North,Keyboard,Accessories,1.0,1022.82,0.05,971.68,UPI
+ORD-1173,2025-10-09,CUST-023,Bengaluru,North,Headphones,Accessories,6.0,2005.76,0.05,11432.83,Net Banking
+ORD-1174,2025-09-21,CUST-037,Kolkata,North,Smartphone,Mobiles,4.0,21791.55,0.1,78449.58,UPI
+ORD-1175,2025-09-12,CUST-053,Patna,South,Laptop,Computers,4.0,62578.98,0.05,237800.12,Net Banking
+ORD-1176,2025-06-18,CUST-026,Hyderabad,South,Laptop,Computers,2.0,51613.77,0.05,98066.16,Net Banking
+ORD-1177,2025-09-19,CUST-079,Kolkata,West,Keyboard,Accessories,7.0,1030.83,0.15,6133.44,Cash
+ORD-1178,2025-02-28,CUST-018,Pune,South,Laptop,Computers,3.0,51773.7,0.0,155321.1,UPI
+ORD-1179,2025-11-25,CUST-044,Pune,North,Keyboard,Accessories,6.0,931.52,0.1,5030.21,UPI
+ORD-1180,2025-07-02,CUST-030,Pune,East,Smartphone,Mobiles,4.0,24322.76,0.0,97291.04,Cash
+ORD-1181,2025-12-09,CUST-033,Delhi,West,Keyboard,Accessories,3.0,865.24,0.2,2076.58,UPI
+ORD-1182,2025-02-25,CUST-033,Delhi,North,Keyboard,Accessories,1.0,1019.22,0.05,968.26,Net Banking
+ORD-1183,2025-07-01,CUST-068,Pune,North,Keyboard,Accessories,1.0,836.43,0.0,836.43,Cash
+ORD-1184,2025-09-12,CUST-071,Patna,North,Headphones,Accessories,1.0,1662.44,0.1,1496.2,Net Banking
+ORD-1185,2025-06-30,CUST-043,Patna,North,Monitor,Computers,7.0,11421.56,0.1,71955.83,Card
+ORD-1186,2025-06-12,CUST-006,Jaipur,North,Smartphone,Mobiles,3.0,24904.13,0.0,74712.39,Net Banking
+ORD-1187,2025-03-02,CUST-043,Bengaluru,East,Smartphone,Mobiles,4.0,21938.01,0.1,78976.84,Net Banking
+ORD-1188,2025-05-20,CUST-015,Jaipur,North,Headphones,Accessories,3.0,1597.86,0.0,4793.58,Card
+ORD-1189,2025-03-29,CUST-045,Jaipur,North,Mouse,Accessories,7.0,449.54,0.05,2989.44,UPI
+ORD-1190,2025-04-21,CUST-013,Jaipur,North,Smartphone,Mobiles,7.0,19485.09,0.0,136395.63,Card
+ORD-1191,2025-09-07,CUST-033,Pune,East,Mouse,Accessories,5.0,494.75,0.2,1979.0,Cash
+ORD-1192,2025-08-19,CUST-066,Patna,South,Smartphone,Mobiles,6.0,24100.83,0.2,115683.98,Card
+ORD-1193,2025-08-10,CUST-028,Pune,North,Mouse,Accessories,2.0,563.1,0.15,957.27,Net Banking
+ORD-1194,2025-05-13,CUST-005,Hyderabad,East,Headphones,Accessories,1.0,1866.26,0.15,1586.32,Net Banking
+ORD-1195,2025-12-17,CUST-036,Kolkata,East,Keyboard,Accessories,2.0,1014.42,0.1,1825.96,Net Banking
+ORD-1196,2025-02-01,CUST-071,Delhi,South,Laptop,Computers,4.0,51384.79,0.2,164431.33,Card
+ORD-1197,2025-05-06,CUST-051,Bengaluru,South,Keyboard,Accessories,1.0,806.13,0.15,685.21,UPI
+ORD-1198,2025-02-13,CUST-058,Bengaluru,South,Mouse,Accessories,5.0,533.93,0.05,2536.17,Cash
+ORD-1199,2025-05-04,CUST-077,Pune,South,Monitor,Computers,5.0,11902.02,0.15,50583.59,Cash
+ORD-1200,2025-12-18,CUST-047,Delhi,West,Smartphone,Mobiles,1.0,24283.65,0.15,20641.1,Card
+ORD-1201,2025-05-14,CUST-080,Bengaluru,East,Smartphone,Mobiles,7.0,23647.48,0.05,157255.74,Net Banking
+ORD-1202,2025-11-28,CUST-058,Kolkata,East,Monitor,Computers,2.0,13611.13,0.05,25861.15,Cash
+ORD-1203,2025-06-30,CUST-058,Pune,East,Headphones,Accessories,3.0,1833.38,0.0,5500.14,Cash
+ORD-1204,2025-09-13,CUST-033,Kolkata,East,Mouse,Accessories,3.0,522.06,0.1,1409.56,Card
+ORD-1205,2025-06-16,CUST-008,Kolkata,East,Headphones,Accessories,4.0,1597.94,0.2,5113.41,UPI
+ORD-1206,2025-04-08,CUST-071,Kolkata,West,Monitor,Computers,6.0,10271.16,0.15,52382.92,UPI
+ORD-1207,2025-10-06,CUST-020,Jaipur,East,Laptop,Computers,6.0,60950.4,0.15,310847.04,UPI
+ORD-1208,2025-12-20,CUST-023,Kolkata,South,Laptop,Computers,7.0,49037.8,0.05,326101.37,Cash
+ORD-1209,2025-04-07,CUST-044,Pune,East,Mouse,Accessories,7.0,455.38,0.2,2550.13,Net Banking
+ORD-1210,2025-10-12,CUST-025,Patna,North,Mouse,Accessories,5.0,463.27,0.15,1968.9,Card
+ORD-1211,2025-04-06,CUST-055,Pune,North,Keyboard,Accessories,7.0,872.91,0.1,5499.33,Cash
+ORD-1212,2025-09-19,CUST-030,Bengaluru,North,Headphones,Accessories,5.0,1859.52,0.2,7438.08,Net Banking
+ORD-1213,2025-10-15,CUST-044,Patna,South,Mouse,Accessories,6.0,473.33,0.2,2271.98,Card
+ORD-1214,2025-06-14,CUST-033,Jaipur,West,Monitor,Computers,6.0,11079.14,0.05,63151.1,Net Banking
+ORD-1215,2025-09-26,CUST-060,Jaipur,West,Smartphone,Mobiles,6.0,25156.15,0.0,150936.9,UPI
+ORD-1216,2025-04-10,CUST-056,Mumbai,East,Keyboard,Accessories,1.0,888.24,0.1,799.42,Cash
+ORD-1217,2025-01-29,CUST-047,Kolkata,South,Monitor,Computers,3.0,11128.11,0.1,30045.9,Card
+ORD-1218,2025-02-05,CUST-046,Mumbai,South,Smartphone,Mobiles,5.0,24379.76,0.2,97519.04,UPI
+ORD-1219,2025-06-13,CUST-068,Mumbai,North,Laptop,Computers,3.0,59908.93,0.0,179726.79,Cash
+ORD-1220,2025-11-26,CUST-037,Jaipur,South,Keyboard,Accessories,5.0,870.32,0.0,4351.6,UPI
+ORD-1221,2025-02-16,CUST-050,Jaipur,West,Mouse,Accessories,2.0,488.42,0.1,879.16,Card
+ORD-1222,2025-06-16,CUST-048,Hyderabad,North,Mouse,Accessories,5.0,445.7,0.0,2228.5,Card
+ORD-1223,2025-09-14,CUST-009,Patna,West,Headphones,Accessories,7.0,1888.26,0.1,11896.04,Cash
+ORD-1224,2025-03-15,CUST-020,Pune,South,Smartphone,Mobiles,2.0,22344.42,0.1,40219.96,Cash
+ORD-1225,2025-09-21,CUST-080,Delhi,East,Keyboard,Accessories,5.0,1032.85,0.0,5164.25,UPI
+ORD-1226,2025-04-22,CUST-026,Kolkata,South,Laptop,Computers,5.0,62864.96,0.15,267176.08,Card
+ORD-1227,2025-10-23,CUST-054,Hyderabad,South,Smartphone,Mobiles,3.0,19039.37,0.05,54262.2,Card
+ORD-1228,2025-07-31,CUST-075,Bengaluru,South,Keyboard,Accessories,5.0,986.73,0.2,3946.92,Card
+ORD-1229,2025-07-19,CUST-040,Mumbai,West,Smartphone,Mobiles,6.0,23989.17,0.0,143935.02,Card
+ORD-1230,2025-03-06,CUST-027,Mumbai,South,Laptop,Computers,4.0,48335.57,0.2,154673.82,Cash
+ORD-1231,2025-06-19,CUST-001,Delhi,South,Smartphone,Mobiles,1.0,19048.53,0.05,18096.1,Net Banking
+ORD-1232,2025-11-09,CUST-060,Hyderabad,South,Keyboard,Accessories,1.0,941.11,0.0,941.11,UPI
+ORD-1233,2025-01-08,CUST-066,Pune,East,Laptop,Computers,2.0,60953.22,0.05,115811.12,Card
+ORD-1234,2025-10-04,CUST-044,Patna,East,Keyboard,Accessories,1.0,871.51,0.0,871.51,Card
+ORD-1235,2025-06-29,CUST-061,Patna,South,Smartphone,Mobiles,6.0,22027.58,0.1,118948.93,Card
+ORD-1236,2025-09-20,CUST-052,Hyderabad,West,Headphones,Accessories,3.0,1642.52,0.05,4681.18,UPI
+ORD-1237,2025-08-31,CUST-015,Delhi,West,Keyboard,Accessories,1.0,812.6,0.0,812.6,UPI
+ORD-1238,2025-06-07,CUST-080,Patna,North,Headphones,Accessories,5.0,1604.09,0.2,6416.36,Card
+ORD-1239,2025-04-23,CUST-079,Jaipur,West,Mouse,Accessories,3.0,556.26,0.2,1335.02,Card
+ORD-1240,2025-08-17,CUST-076,Kolkata,South,Smartphone,Mobiles,5.0,23030.09,0.05,109392.93,Cash
